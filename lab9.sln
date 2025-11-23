@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab9", "lab9.csproj", "{B2A1E552-1A7F-41DF-A244-5EA91D18F286}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "lab9Tests", "..\lab9Tests\lab9Tests.csproj", "{60280C78-6D5B-4976-80FE-F40C74CED48D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B2A1E552-1A7F-41DF-A244-5EA91D18F286}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B2A1E552-1A7F-41DF-A244-5EA91D18F286}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B2A1E552-1A7F-41DF-A244-5EA91D18F286}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B2A1E552-1A7F-41DF-A244-5EA91D18F286}.Release|Any CPU.Build.0 = Release|Any CPU
+		{60280C78-6D5B-4976-80FE-F40C74CED48D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{60280C78-6D5B-4976-80FE-F40C74CED48D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{60280C78-6D5B-4976-80FE-F40C74CED48D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{60280C78-6D5B-4976-80FE-F40C74CED48D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F424DDD5-5A10-4A29-B92A-B1B2E5AD3096}
+	EndGlobalSection
+EndGlobal
